@@ -1,0 +1,12 @@
+{
+  "interval": 1.0,
+  "seed": 0,
+  "dir": "/home/GM/myproject/robustlight/Data/16_3/",
+  "roadnetFile": "roadnet.json",
+  "flowFile": "flow.json",
+  "rlTrafficLight": true,
+  "laneChange": false,
+  "saveReplay": false,
+  "roadnetLogFile": "replay_roadnet_16_3.json",
+  "replayLogFile": "replay_16_3.txt"
+}

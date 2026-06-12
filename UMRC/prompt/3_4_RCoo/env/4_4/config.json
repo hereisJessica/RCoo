@@ -1,0 +1,12 @@
+{
+  "interval": 1.0,
+  "seed": 0,
+  "dir": "E:\\4_4\\DDPG-MIX_4_4\\env\\4_4\\",
+  "roadnetFile": "roadnet.json",
+  "flowFile": "flow.json",
+  "rlTrafficLight": true,
+  "laneChange": false,
+  "saveReplay": false,
+  "roadnetLogFile":"replay_roadnet_4_4.json",
+  "replayLogFile": "replay_4_4.txt"
+}
